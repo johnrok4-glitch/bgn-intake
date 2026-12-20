@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>밝은눈안과 제휴 검사 신청</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="page"><header><span class="badge">밝은눈안과 제휴 검사 안내</span><h1>편하게 검사<br>신청해 주세요</h1><p>남겨주신 연락처로 상담사가 순서대로 연락드립니다.</p></header>
+<section class="card" id="form-card"><div class="heading"><div><span class="eyebrow">상담 신청</span><h2>신청자 정보</h2></div><span class="chip">약 1분</span></div>
+<p id="notice" class="notice" hidden></p>
+<form id="intake" novalidate>
+<label class="field" id="partner-field"><span>제휴처와 지점 <b>*</b></span><select name="partner" required><option value="">제휴처와 지점을 선택해 주세요</option></select><small>해당되는 곳이 없다면 전화 상담으로 알려주세요.</small></label>
+<label class="field"><span>검사받는 분 이름 <b>*</b></span><input name="name" autocomplete="name" maxlength="80" required placeholder="이름을 입력해 주세요"></label>
+<label class="field"><span>연락받을 번호 <b>*</b></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="010-0000-0000"></label>
+<label class="field"><span>출생연도 <b>*</b></span><input name="birth_year" type="number" inputmode="numeric" min="1900" max="2100" required placeholder="예: 2000"></label>
+<label class="field"><span>당일 수술 고려 <b>*</b></span><select name="visit_choice" required><option value="">선택해 주세요</option><option value="same_day_surgery">검사 후 당일 수술 고려</option><option value="exam_only">검사만</option><option value="decide_after_consult">상담 후 결정</option><option value="phone_first">전화 상담만 먼저</option></select></label>
+<label class="field"><span>동반 검사 <b>*</b></span><select name="companion_choice" required><option value="">선택해 주세요</option><option value="alone">혼자</option><option value="with_parents">부모님과</option><option value="with_friends_siblings">친구·형제와</option><option value="decide_after_consult">상담 후 결정</option></select></label>
+<details class="extra"><summary>부모님 번호·회원 관계를 알려주고 싶어요 <span>선택</span></summary><label class="check"><input type="checkbox" name="parent_phone"> 부모님 번호로 신청</label><p class="hint">체크하면 연락처 관계를 ‘부모’로 기록합니다. 번호 주인에게 안내해 주세요.</p><label class="field"><span>회원 관계 (선택)</span><select name="member_relation"><option value="needs_confirmation">상담 시 확인</option><option value="self">본인·임직원</option><option value="spouse">배우자</option><option value="direct_family">직계가족</option></select></label></details>
+<label class="consent"><input type="checkbox" name="consent" required><span><strong>개인정보 수집·이용에 동의합니다. <b>*</b></strong><small>수집 목적: 검사 상담·예약 안내 연락 / 수집 항목: 이름, 연락처, 출생연도, 제휴처, 검사·동반 선택 / 보유 기간: 상담 종료 후 1년 / 동의를 거부할 수 있으며, 거부 시 온라인 신청은 어렵고 전화로 상담받을 수 있습니다.</small></span></label>
+<p id="error" role="alert" class="error"></p><button id="submit" type="submit">상담 신청하기 <span>→</span></button><p class="foot">희망일과 동반 인원은 상담할 때 여쭤볼게요.</p></form></section>
+<section class="card success" id="success" hidden><div class="success-icon">✓</div><span class="eyebrow">신청 완료</span><h2>접수가 완료됐어요</h2><p>상담사가 순서대로 연락드릴게요.</p><div class="number"><small>접수번호</small><strong id="registration"></strong></div><p>희망일과 동반 인원은 상담할 때 확인합니다.</p></section><footer>검사 전 궁금한 점은 상담 시 편하게 말씀해 주세요.</footer></main><script src="config.js"></script><script src="app.js"></script></body></html>
